@@ -13,6 +13,8 @@ En concreto, estos ataques estan pensados para su compilación en GCC (el comand
 
 En el repositorio no sólo se incluyen los POCs y sus distintas versiones, sino que se visualzian otros ficheros como los POCs relativos para 32 bits u otras pruebas que ayudaron al desarrollo del POC final. Los detalles del objetivo y desarrollo (en los propios POCs también se incluyen comentarios que ayudan a la comprensión de estos) de estos POCs se puede visualziar en [https://webdiis.unizar.es/~ricardo/files/TFMs/Deteccion-patrones-identificacion-ataques-heap-Windows_TFM_ULE.pdf](https://webdiis.unizar.es/~ricardo/files/TFMs/Deteccion-patrones-identificacion-ataques-heap-Windows_TFM_ULE.pdf)
 
+Además, también se incluye una versión actualizada del plugin [HeapList](https://webdiis.unizar.es/~ricardo/files/papers/UrozDR-FSIDI-26.pdf) de [Volatility 3](https://volatilityfoundation.org/the-volatility-framework/), el cual permite analizar el comportamiento de estos ataques mediante volcados de la memoria dinámica. Este proceso también es detallado en el anterior enlace, así como los resultados de dicho análisis que han llevado a la actualización del plugin permitiendo que este sea capaz de detectar tanto el heap overflow como el heap spraying.
+
 # Proofs of Concept Against the Windows Heap
 
 This repository contains a series of proof-of-concept implementations of the following attacks against the Windows heap:
@@ -29,3 +31,5 @@ Specifically, these attacks are designed to be compiled using GCC (the exact com
 
 The repository includes not only the POCs and their different versions, but also additional files such as 32-bit related POCs and other tests that contributed to the development of the final POCs. Further details about the objectives and development (the POCs themselves also include comments to aid understanding) can be found at:
 [https://webdiis.unizar.es/~ricardo/files/TFMs/Deteccion-patrones-identificacion-ataques-heap-Windows_TFM_ULE.pdf](https://webdiis.unizar.es/~ricardo/files/TFMs/Deteccion-patrones-identificacion-ataques-heap-Windows_TFM_ULE.pdf)
+
+Additionally, an updated version of the [HeapList](https://webdiis.unizar.es/~ricardo/files/papers/UrozDR-FSIDI-26.pdf) plugin for [Volatility 3](https://volatilityfoundation.org/the-volatility-framework/) is also included, which allows analyzing the behavior of these attacks through dynamic memory dumps. This process is also detailed in the previous link, as well as the results of that analysis, which led to the plugin update enabling it to detect both heap overflow and heap spraying.
